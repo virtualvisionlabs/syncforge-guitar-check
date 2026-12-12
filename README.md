@@ -55,4 +55,6 @@ The standalone application is `src\bin\Release\net472\GuitarCheck.exe`. Tests us
 
 ---
 
-SyncForge · VirtualVision Labs. Independent community utility. Product names identify the controllers and games used for testing.
+SyncForge · VirtualVision Labs. Independent community utility, free and open source under the [MIT License](LICENSE). Not affiliated with or endorsed by the makers of Stage Tour, Guitar Hero or Rock Band. Product names identify the controllers and games used for testing.
+
+Your guitar or game isn't listed, or something looks wrong? [Open an issue](../../issues) with the copied report.
