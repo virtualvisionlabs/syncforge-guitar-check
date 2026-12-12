@@ -6,7 +6,7 @@ Vérifiez les boutons de votre guitare avant de lancer un jeu de rythme. L’app
 
 ![Guitares et signal dans SyncForge Guitar Check](dashboard-fr.png)
 
-*Aperçu avec des données de démonstration.*
+*Aperçu avec des données de démonstration. Une vraie capture, avec deux guitares, est dans le [README anglais](../README.md).*
 
 ## Essai rapide
 

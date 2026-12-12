@@ -4,13 +4,17 @@
 
 Check a guitar controller before launching a rhythm game. See which frets register, count upstrokes and downstrokes, and compare the USB and Bluetooth report streams over 20 seconds.
 
-![SyncForge Guitar Check displaying two simulated guitar inputs](docs/dashboard.png)
+![SyncForge Guitar Check with a PS3 Guitar Hero guitar over USB and a Rock Band 4 Stratocaster over Bluetooth](docs/dashboard.png)
 
-*Example with simulated signals. The graph shows reports received by Windows.*
+*Real capture: a PS3 guitar (USB) and a Rock Band 4 Stratocaster (Bluetooth), both active. The graph shows reports received by Windows.*
+
+![Report after a 20-second test](docs/report.png)
+
+*The 20 s report from the same session. Only the PS3 guitar was played during this test, so the Stratocaster shows its signal but no presses.*
 
 ## Quick check
 
-1. Run `GuitarCheck.exe` on Windows with .NET Framework 4.7.2 or later. The app runs from a single file.
+1. Run `GuitarCheck.exe` on Windows with .NET Framework 4.7.2 or later. The app runs from a single file. The beta is not code-signed, so Windows SmartScreen may warn on first launch: choose **More info**, then **Run anyway**.
 2. Turn on the guitar. Select its name, then press the five main frets and strum both ways. **7/7** means each of those controls registered at least once.
 3. Choose **Run 20 s test**. Try five upstrokes and five downstrokes. Hold a chord for a few seconds. Each press should count once.
 4. Choose **Report** to review both guitars. **Copy report** puts the summary on the clipboard. The reset arrow returns to live mode.
