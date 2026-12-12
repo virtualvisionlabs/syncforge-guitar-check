@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Product>SyncForge Guitar Check</Product>
+    <AssemblyTitle>SyncForge Guitar Check</AssemblyTitle>
+    <Description>Read-only guitar controller diagnostics for Windows</Description>
+    <ApplicationIcon>GuitarCheck.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="SyncForge.png" LogicalName="SyncForge.png" />
+    <InternalsVisibleTo Include="GuitarCheck.Tests" />
+  </ItemGroup>
+</Project>

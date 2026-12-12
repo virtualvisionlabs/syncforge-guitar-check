@@ -1,0 +1,16 @@
+name: Windows
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: dotnet build GuitarCheck.sln -c Release
+      - name: Test
+        run: .\tests\bin\Release\net472\GuitarCheck.Tests.exe
